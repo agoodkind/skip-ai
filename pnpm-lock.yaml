@@ -52,8 +52,8 @@ importers:
         specifier: ^19.3.0
         version: 19.3.0(@types/react@19.3.3)
       '@types/web':
-        specifier: ^0.0.367
-        version: 0.0.367
+        specifier: ^0.0.368
+        version: 0.0.368
       '@types/webextension-polyfill':
         specifier: ^0.12.6
         version: 0.12.6
@@ -70,8 +70,8 @@ importers:
         specifier: ^10.7.1
         version: 10.7.1(postcss@8.5.34)
       chrome-types:
-        specifier: ^0.1.465
-        version: 0.1.465
+        specifier: ^0.1.466
+        version: 0.1.466
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -100,8 +100,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       globals:
-        specifier: ^17.14.0
-        version: 17.14.0
+        specifier: ^17.15.0
+        version: 17.15.0
       jiti:
         specifier: ^2.7.0
         version: 2.7.0
@@ -529,8 +529,8 @@ packages:
   '@types/web@0.0.279':
     resolution: {integrity: sha512-JXvFfMxLwNgMfEUaMva2j+LqewbNnsF+Q/2It6KQUWA+bLYtg7wJ+kKPbNLF/PyjQe5H6omTD4V2QaUtbGK7hg==}
 
-  '@types/web@0.0.367':
-    resolution: {integrity: sha512-QdJAdjIXc3FFeYbbf1zR0NT5ZDqD7m+ZIXCaV2qM86nb+StTMYsXzcuL0WBfpWYa44Foji+1lAYz96ehncisGw==}
+  '@types/web@0.0.368':
+    resolution: {integrity: sha512-002m3+xgOrXeJCuB2oRFRItsf3jem2QqPUv4yinJND8hddcnTa/Kdz5DRRMP4MGvqgywRLMsriM3YdVm2UU/HA==}
 
   '@types/webextension-polyfill@0.12.6':
     resolution: {integrity: sha512-XTNQSGiQaipt1iocbpHSjYHd+Ujcya+K5H4H2uH7JwycReTFixoYqGWIKih2Ec072NuEW2lAyXRDYmlEx00+cw==}
@@ -670,8 +670,8 @@ packages:
   caniuse-lite@1.0.30001829:
     resolution: {integrity: sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==}
 
-  chrome-types@0.1.465:
-    resolution: {integrity: sha512-pbWvxOzinoMkXO9/QyFB2hHHw+mazKSPnU8iATS36frtkPu/3POobzyZNMeFSVShvzGd3i8n/RuKaXmJxee5og==}
+  chrome-types@0.1.466:
+    resolution: {integrity: sha512-WJ7LSc+g2fJbUAPvj57pC8pO5bPjtPxP6gNP80Xta3R5tEHr7dqZnEsVCTnawgtgH85wCEd4jo12Jk7KOrTIvQ==}
 
   clsx@2.1.1:
     resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
@@ -922,8 +922,8 @@ packages:
     resolution: {integrity: sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A==}
     engines: {node: '>=10.13.0'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   gopd@1.2.0:
@@ -1678,7 +1678,7 @@ snapshots:
 
   '@types/web@0.0.279': {}
 
-  '@types/web@0.0.367': {}
+  '@types/web@0.0.368': {}
 
   '@types/webextension-polyfill@0.12.6': {}
 
@@ -1863,7 +1863,7 @@ snapshots:
 
   caniuse-lite@1.0.30001829: {}
 
-  chrome-types@0.1.465: {}
+  chrome-types@0.1.466: {}
 
   clsx@2.1.1: {}
 
@@ -2151,7 +2151,7 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   gopd@1.2.0: {}
 
